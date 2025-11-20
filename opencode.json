@@ -1,0 +1,23 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    "mcp": {
+        "kali_mcp": {
+            "type": "local",
+            "command": [
+                "docker",
+                "exec",
+                "-i",
+                "kali-mcp",
+                "python3",
+                "/opt/MCP-Kali-Server/mcp_server.py",
+                "--server",
+                "http://127.0.0.1:5000"
+            ],
+            "environment": {
+                "PYTHONUNBUFFERED": "1"
+            },
+            "enabled": true,
+            "timeout": 30000
+        }
+    },
+}
